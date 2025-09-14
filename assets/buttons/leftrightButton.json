@@ -1,0 +1,8 @@
+{
+  "com.badlogic.gdx.scenes.scene2d.ui.Button$ButtonStyle": {
+    "default": {
+      "up": "lr_up",
+      "down": "lr_down"
+    }
+  }
+}

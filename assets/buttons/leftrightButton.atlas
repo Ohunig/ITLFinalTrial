@@ -1,0 +1,20 @@
+
+leftrightButton.png
+size: 128, 128
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+lr_down
+  rotate: false
+  xy: 1, 37
+  size: 100, 30
+  orig: 100, 30
+  offset: 0, 0
+  index: -1
+lr_up
+  rotate: false
+  xy: 1, 69
+  size: 100, 30
+  orig: 100, 30
+  offset: 0, 0
+  index: -1

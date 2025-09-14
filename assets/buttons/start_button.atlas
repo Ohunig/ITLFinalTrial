@@ -1,0 +1,20 @@
+
+start_button.png
+size: 128, 128
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+start_down
+  rotate: false
+  xy: 1, 69
+  size: 100, 30
+  orig: 100, 30
+  offset: 0, 0
+  index: -1
+start_up (2)
+  rotate: false
+  xy: 1, 37
+  size: 100, 30
+  orig: 100, 30
+  offset: 0, 0
+  index: -1

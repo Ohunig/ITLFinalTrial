@@ -1,0 +1,8 @@
+{
+  "com.badlogic.gdx.scenes.scene2d.ui.Button$ButtonStyle": {
+    "default": {
+      "up": "plus_button_up",
+      "down": "plus_button_down"
+    }
+  }
+}
